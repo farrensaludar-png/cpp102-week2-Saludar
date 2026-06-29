@@ -1,0 +1,6 @@
+Step 1 Start
+Step 2 Enter your FirstNUmber :
+Step 3 Enter your SecondNumber :
+Step 4 FirstNUmber = SecondNumber :
+Step 5 total/equal
+Step 6 END
